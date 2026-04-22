@@ -1,6 +1,6 @@
 ## Olu Kareem
 
-Developer based in Brooklyn. Building audio tools and creative mobile apps.
+Developer based in Brooklyn. Building creative mobile apps and tools.
 
 Currently engineering **ACKRITE** — a suite of creative tools for musicians and makers, built across mobile, audio DSP, and web.
 
@@ -10,7 +10,7 @@ Previously at **Splice**, where I shipped desktop and mobile products to million
 
 **Core stack**
 
-TypeScript · React Native · Rust · Kotlin · Next.js · Supabase · Web Audio API · Expo
+TypeScript &nbsp;·&nbsp; React Native &nbsp;·&nbsp; Rust &nbsp;·&nbsp; Kotlin &nbsp;·&nbsp; Next.js &nbsp;·&nbsp; Supabase &nbsp;·&nbsp; Web Audio API &nbsp;·&nbsp; Expo
 
 ---
 
